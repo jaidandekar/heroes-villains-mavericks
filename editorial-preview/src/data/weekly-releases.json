@@ -1,132 +1,130 @@
 {
   "schemaVersion": 1,
-  "weekStart": "2026-12-07",
-  "weekEnd": "2026-12-13",
-  "verifiedOn": "2026-12-09",
+  "weekStart": "2026-12-14",
+  "weekEnd": "2026-12-20",
+  "verifiedOn": "2026-12-20",
   "scope": "Marvel and DC; guide-related releases prioritized. Selected releases, not a complete catalog.",
   "entries": [
     {
-      "id": "dc-green-lantern-corps-23",
-      "title": "Green Lantern Corps #23",
+      "id": "marvel-fantastic-four-20",
+      "title": "Fantastic Four #20",
+      "publisher": "Marvel",
+      "format": "single-issue",
+      "creators": "Ryan North · Ramon Rosanas",
+      "releaseDate": "2026-12-16",
+      "guideIds": [
+        "fantastic-four"
+      ],
+      "summary": "Unable to defeat powerful alien attackers, the Fantastic Four must overcome language and dimensional barriers, with Johnny Storm their best hope.",
+      "source": "https://prhcomics.com/book/?isbn=75960621122702011",
+      "coverSource": "https://images.penguinrandomhouse.com/cover/700jpg/75960621122702011",
+      "cover": "media/weekly/marvel-fantastic-four-20.jpg",
+      "sourceLabel": "Penguin Random House Comics Retail",
+      "verifiedOn": "2026-12-20",
+      "significance": 1,
+      "quality": 2,
+      "isbn": "75960621122702011"
+    },
+    {
+      "id": "marvel-midnight-spider-man-3",
+      "title": "Midnight Spider-Man #3",
+      "publisher": "Marvel",
+      "format": "single-issue",
+      "creators": "Phillip Kennedy Johnson · SCIETRONC",
+      "releaseDate": "2026-12-16",
+      "guideIds": [
+        "spiderman"
+      ],
+      "summary": "Peter Parker struggles to reclaim his humanity while Oscorp hunts him and Doctor Octavius creates another synthetic mutant.",
+      "source": "https://prhcomics.com/book/?isbn=75960621681900311",
+      "coverSource": "https://images.penguinrandomhouse.com/cover/700jpg/75960621681900311",
+      "cover": "media/weekly/marvel-midnight-spider-man-3.jpg",
+      "sourceLabel": "Penguin Random House Comics Retail",
+      "verifiedOn": "2026-12-20",
+      "significance": 1,
+      "quality": 2,
+      "isbn": "75960621681900311"
+    },
+    {
+      "id": "dc-absolute-batman-beyond-ark-m-1",
+      "title": "Absolute Batman: Beyond Ark M #1",
       "publisher": "DC",
       "format": "single-issue",
-      "creators": "Morgan Hampton · Will Conrad · Serg Acuña · Scott Godlewski · Fernando Pasarin",
-      "releaseDate": "2026-12-09",
+      "creators": "Scott Snyder · Frank Tieri · Francesco Francavilla",
+      "releaseDate": "2026-12-16",
       "guideIds": [
-        "green-lantern"
+        "batman"
       ],
-      "summary": "The Corps discovers that the source of their rings’ emotional energy is a long-imprisoned child of Maltus, now awake and furious.",
-      "source": "https://www.dc.com/comics/green-lantern-corps-2025/green-lantern-corps-2025-23",
-      "coverSource": "https://static.dc.com/dc/files/default_images/6080bc7c-7ef6-42f6-aea4-020e80c51737/0e75e202-4df9-4000-9ef2-4f2299e14818/0.jpg?w=800",
-      "cover": "media/weekly/dc-green-lantern-corps-23.jpg",
+      "summary": "The Joker surveys his empire of Arks as new horrors beyond Ark M threaten the world of Absolute Batman.",
+      "source": "https://www.dc.com/comics/absolute-batman-2024/absolute-batman-beyond-ark-m-2026-1",
+      "coverSource": "https://static.dc.com/dc/files/default_images/0e67db91-18e8-4acd-83ba-b3d8709b3909/1a874847-2db1-4cb0-a1ba-94aab89562e3/0.jpg?w=800",
+      "cover": "media/weekly/dc-absolute-batman-beyond-ark-m-1.jpg",
       "sourceLabel": "DC",
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-20",
+      "significance": 2,
+      "quality": 2
+    },
+    {
+      "id": "dc-detective-comics-1116",
+      "title": "Detective Comics #1116",
+      "publisher": "DC",
+      "format": "single-issue",
+      "creators": "Tom Taylor · Mikel Janín",
+      "releaseDate": "2026-12-16",
+      "guideIds": [
+        "batman"
+      ],
+      "summary": "Batman investigates the murder that put Clark Kent behind bars, confronting evidence that challenges his faith in his friend.",
+      "source": "https://www.dc.com/comics/detective-comics-2016/detective-comics-2016-1116",
+      "coverSource": "https://static.dc.com/dc/files/default_images/253b056f-3fc8-43f1-9cd8-9204cf87440a/70060231-4f22-45be-a407-66759e78febd/0.jpg?w=800",
+      "cover": "media/weekly/dc-detective-comics-1116.jpg",
+      "sourceLabel": "DC",
+      "verifiedOn": "2026-12-20",
       "significance": 1,
       "quality": 2
     },
     {
-      "id": "marvel-amazing-spider-man-1005",
-      "title": "Amazing Spider-Man #1005",
-      "publisher": "Marvel",
-      "format": "single-issue",
-      "creators": "Joe Kelly · Javier Garrón · Stefano Caselli",
-      "releaseDate": "2026-12-09",
-      "guideIds": [
-        "spiderman"
-      ],
-      "summary": "Spider-Man and Wolverine try to rescue J. Jonah Jameson from Itsy Bitsy as new trouble brews around Damage Control and Ravage.",
-      "source": "https://prhcomics.com/book/?isbn=75960623001300511",
-      "coverSource": "https://images.penguinrandomhouse.com/cover/700jpg/75960623001300511",
-      "cover": "media/weekly/marvel-amazing-spider-man-1005.jpg",
-      "sourceLabel": "Penguin Random House Comics Retail",
-      "verifiedOn": "2026-12-09",
-      "significance": 1,
-      "quality": 2,
-      "isbn": "75960623001300511"
-    },
-    {
-      "id": "marvel-your-friendly-neighborhood-spider-man-2026-1",
-      "title": "Your Friendly Neighborhood Spider-Man #1",
-      "publisher": "Marvel",
-      "format": "single-issue",
-      "creators": "Christos Gage · Eric Gapstur",
-      "releaseDate": "2026-12-09",
-      "guideIds": [
-        "spiderman"
-      ],
-      "summary": "Peter Parker and his friends investigate fresh trouble at Oscorp in a story set between seasons of the animated series.",
-      "source": "https://prhcomics.com/book/?isbn=75960621611600111",
-      "coverSource": "https://images.penguinrandomhouse.com/cover/700jpg/75960621611600111",
-      "cover": "media/weekly/marvel-your-friendly-neighborhood-spider-man-2026-1.jpg",
-      "sourceLabel": "Penguin Random House Comics Retail",
-      "verifiedOn": "2026-12-09",
-      "significance": 2,
-      "quality": 2,
-      "isbn": "75960621611600111"
-    },
-    {
-      "id": "marvel-fantastic-four-slott-omnibus-2",
-      "title": "Fantastic Four by Dan Slott Omnibus Vol. 2",
+      "id": "marvel-captain-america-vol-2-dooms-shadow",
+      "title": "Captain America Vol. 2: Doom’s Shadow",
       "publisher": "Marvel",
       "format": "collected-edition",
-      "creators": "Dan Slott · Christopher Cantwell · R.B. Silva · Zé Carlos · various creators",
-      "releaseDate": "2026-12-08",
+      "creators": "Chip Zdarsky · Frank Alpizar · Delio Diaz · Jan Bazaldua",
+      "releaseDate": "2026-12-15",
       "guideIds": [
-        "fantastic-four",
         "doctor-doom"
       ],
-      "summary": "Doctor Doom’s wedding and the Reckoning War anchor this hardcover collecting the conclusion of Dan Slott’s Fantastic Four run.",
-      "source": "https://prhcomics.com/book/?isbn=9781302961220",
-      "coverSource": "https://images.penguinrandomhouse.com/cover/700jpg/9781302961220",
-      "cover": "media/weekly/marvel-fantastic-four-slott-omnibus-2.jpg",
+      "summary": "Captain America enters a divided Latveria after One World Under Doom in this paperback collecting Captain America #6–11.",
+      "source": "https://prhcomics.com/book/?isbn=9781302964047",
+      "coverSource": "https://images.penguinrandomhouse.com/cover/700jpg/9781302964047",
+      "cover": "media/weekly/marvel-captain-america-vol-2-dooms-shadow.jpg",
       "sourceLabel": "Penguin Random House Comics Retail",
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-20",
       "significance": 2,
       "quality": 2,
-      "isbn": "9781302961220",
-      "binding": "Hardcover"
+      "isbn": "9781302964047",
+      "binding": "Paperback"
     },
     {
-      "id": "dc-batman-gotham-by-gaslight-absolute",
-      "title": "Batman: Gotham by Gaslight — Absolute Edition",
+      "id": "dc-finest-events-legends-part-one",
+      "title": "DC Finest: Events: Legends Part One",
       "publisher": "DC",
       "format": "collected-edition",
-      "creators": "Brian Augustyn · Mike Mignola · P. Craig Russell · Eduardo Barreto",
-      "releaseDate": "2026-12-08",
+      "creators": "John Ostrander · Paul Levitz · John Byrne · Luke McDonnell · various creators",
+      "releaseDate": "2026-12-15",
       "guideIds": [
-        "batman"
+        "batman",
+        "green-lantern"
       ],
-      "summary": "A Victorian Batman hunts Jack the Ripper in this oversized hardcover pairing Gotham by Gaslight with its sequel, Master of the Future.",
-      "source": "https://prhcomics.com/book/?isbn=9781799509202",
-      "coverSource": "https://images.penguinrandomhouse.com/cover/700jpg/9781799509202",
-      "cover": "media/weekly/dc-batman-gotham-by-gaslight-absolute.jpg",
+      "summary": "Darkseid attacks public faith in superheroes in this post-Crisis crossover collection, including Batman and Green Lantern Corps chapters.",
+      "source": "https://prhcomics.com/book/?isbn=9781799509622",
+      "coverSource": "https://images.penguinrandomhouse.com/cover/700jpg/9781799509622",
+      "cover": "media/weekly/dc-finest-events-legends-part-one.jpg",
       "sourceLabel": "Penguin Random House Comics Retail",
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-20",
       "significance": 2,
       "quality": 2,
-      "isbn": "9781799509202",
-      "binding": "Hardcover"
-    },
-    {
-      "id": "dc-batman-black-casebook-deluxe",
-      "title": "Batman: Black Casebook — Deluxe Edition",
-      "publisher": "DC",
-      "format": "collected-edition",
-      "creators": "Bill Finger · Edmond Hamilton · Sheldon Moldoff · Dick Sprang · various creators",
-      "releaseDate": "2026-12-08",
-      "guideIds": [
-        "batman"
-      ],
-      "summary": "This deluxe hardcover collects the strange Batman adventures that inspired Grant Morrison, including rainbow costumes, Bat-Mite, and alternate worlds.",
-      "source": "https://prhcomics.com/book/?isbn=9781799509424",
-      "coverSource": "https://images.penguinrandomhouse.com/cover/700jpg/9781799509424",
-      "cover": "media/weekly/dc-batman-black-casebook-deluxe.jpg",
-      "sourceLabel": "Penguin Random House Comics Retail",
-      "verifiedOn": "2026-12-09",
-      "significance": 2,
-      "quality": 2,
-      "isbn": "9781799509424",
-      "binding": "Hardcover"
+      "isbn": "9781799509622",
+      "binding": "Paperback"
     }
   ]
 }
